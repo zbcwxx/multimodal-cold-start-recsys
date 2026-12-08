@@ -58,6 +58,8 @@ Synthetic 数据上的四模态消融（与真实数据结论独立，仅用于�
 
 环境：Python ≥ 3.9，PyTorch ≥ 2.0。`sbert` 模式需要 `sentence-transformers` 并首次联网下载 `all-MiniLM-L6-v2`。
 
+Windows + Anaconda 环境若报 `OMP: Error #15`（多份 OpenMP 运行时），先设 `set KMP_DUPLICATE_LIB_OK=TRUE`；这是环境冲突，不影响算法。
+
 ```bash
 pip install -r requirements.txt
 
