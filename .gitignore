@@ -1,0 +1,19 @@
+# 数据与模型产物（体积大，按 README 命令重新生成）
+data/
+artifacts/
+*.npy
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
